@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888829818062",
+    "project_id": "gymprogress-45284",
+    "storage_bucket": "gymprogress-45284.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888829818062:android:68a425fc838b4f7706cc9f",
+        "android_client_info": {
+          "package_name": "com.example.fitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkWBCQXdXiwmE44YGivhr5zXgFq95m-Zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
